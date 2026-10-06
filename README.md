@@ -63,6 +63,13 @@ data-structures-algorithms/
 │   ├── backtracking/
 │   └── graph_algorithms/
 ├── tests/
+├── leetcode/        # practice solutions by source
+├── codechef/
+├── algomonster/
+├── educative/
+├── Easy/
+├── dsa3/
+├── dsa4/
 └── README.md
 ```
 
@@ -80,7 +87,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📝 License
 
-This project is open source and available for educational purposes.
+This project is licensed under the MIT License.
 
 ## 📖 Learning Resources
 
