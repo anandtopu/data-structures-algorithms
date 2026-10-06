@@ -1,31 +1,106 @@
-# Data Structures & Algorithms Practice
+# Data Structures and Algorithms
 
-This repository contains Python implementations of common data structures and algorithms. It is intended for learning, practicing, and improving problem-solving skills.
+A comprehensive collection of data structures and algorithms implementations for coding practice and interview preparation.
 
-## Features
+## 📚 Contents
 
-- Implementations of classic data structures (arrays, linked lists, stacks, queues, trees, graphs, etc.)
-- Solutions to popular algorithmic problems (sorting, searching, recursion, dynamic programming, etc.)
-- Well-documented code with clear explanations
-- Unit tests for verifying correctness
+### Data Structures
+- **Arrays**: Dynamic arrays, sorting, searching
+- **Linked Lists**: Singly, doubly, circular linked lists
+- **Stacks**: Array-based and linked list-based implementations
+- **Queues**: Simple queue, circular queue, priority queue, deque
+- **Trees**: Binary trees, BST, AVL, heap, trie
+- **Graphs**: Adjacency matrix, adjacency list representations
+- **Hash Tables**: Hash maps, hash sets with collision handling
 
-## Project Structure
-## Getting Started
+### Algorithms
+- **Sorting**: Bubble, selection, insertion, merge, quick, heap sort
+- **Searching**: Linear, binary, depth-first, breadth-first search
+- **Dynamic Programming**: Classic DP problems and patterns
+- **Greedy Algorithms**: Optimization problems
+- **Backtracking**: Permutations, combinations, N-Queens
+- **Graph Algorithms**: Dijkstra, Floyd-Warshall, Kruskal, Prim
 
-1. **Clone the repository:**
-2. **Run the code:**
-   - Navigate to the desired module and run the Python file.
-   - Example:
-     ```
-     python data_structures/linked_list.py
-     ```
+## 🚀 Getting Started
 
-3. **Run tests:**
+### Prerequisites
+- Python 3.7+
+- Git
 
-## Contributing
+### Installation
+```bash
+git clone https://github.com/anandtopu/data-structures-algorithms.git
+cd data-structures-algorithms
+```
 
-Contributions are welcome! Please open an issue or submit a pull request for improvements or new implementations.
+### Running Examples
+```bash
+python3 data_structures/arrays/dynamic_array.py
+python3 algorithms/sorting/quick_sort.py
+```
 
-## License
+### Running Tests
+```bash
+python3 -m pytest tests/
+```
+
+## 📁 Project Structure
+```
+data-structures-algorithms/
+├── data_structures/
+│   ├── arrays/
+│   ├── linked_lists/
+│   ├── stacks/
+│   ├── queues/
+│   ├── trees/
+│   ├── graphs/
+│   └── hash_tables/
+├── algorithms/
+│   ├── sorting/
+│   ├── searching/
+│   ├── dynamic_programming/
+│   ├── greedy/
+│   ├── backtracking/
+│   └── graph_algorithms/
+├── tests/
+├── leetcode/        # practice solutions by source
+├── codechef/
+├── algomonster/
+├── educative/
+├── Easy/
+├── dsa3/
+├── dsa4/
+└── README.md
+```
+
+## 💡 Usage
+
+Each implementation includes:
+- Clear, documented code
+- Time and space complexity analysis
+- Example usage
+- Test cases
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## 📝 License
 
 This project is licensed under the MIT License.
+
+## 📖 Learning Resources
+
+- [Introduction to Algorithms (CLRS)](https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/)
+- [Algorithm Design Manual](https://www.algorist.com/)
+- [LeetCode](https://leetcode.com/)
+- [HackerRank](https://www.hackerrank.com/)
+
+## ✅ Progress Tracker
+
+Track your learning progress:
+- [ ] Master basic data structures
+- [ ] Implement sorting algorithms
+- [ ] Practice searching algorithms
+- [ ] Solve dynamic programming problems
+- [ ] Complete graph algorithm challenges
