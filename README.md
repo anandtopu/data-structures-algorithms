@@ -1,31 +1,19 @@
-# Data Structures & Algorithms Practice
+# Data Structures and Algorithms in Python
 
-This repository contains Python implementations of common data structures and algorithms. It is intended for learning, practicing, and improving problem-solving skills.
+Python solutions to coding interview and practice problems. Some include a Markdown explanation next to the code.
 
-## Features
+| Folder | Contents |
+|---|---|
+| `leetcode/ArrayandMatrix/` | Arrays and matrices: rotate image, plus one, intersection of two arrays |
+| `leetcode/Hashing/` | Hashing: pangram check, missing number, longest substring with k distinct characters |
+| `dsa3/` | Trees, linked lists, LRU cache and two pointers |
+| `dsa4/` | Heaps, greedy, dynamic programming and shortest path |
+| `codechef/`, `educative/`, `algomonster/` | Problems from other practice sites |
 
-- Implementations of classic data structures (arrays, linked lists, stacks, queues, trees, graphs, etc.)
-- Solutions to popular algorithmic problems (sorting, searching, recursion, dynamic programming, etc.)
-- Well-documented code with clear explanations
-- Unit tests for verifying correctness
+Each solution is a separate file, so you can read or reuse any of them without the rest.
 
-## Project Structure
-## Getting Started
+## Related projects
 
-1. **Clone the repository:**
-2. **Run the code:**
-   - Navigate to the desired module and run the Python file.
-   - Example:
-     ```
-     python data_structures/linked_list.py
-     ```
-
-3. **Run tests:**
-
-## Contributing
-
-Contributions are welcome! Please open an issue or submit a pull request for improvements or new implementations.
-
-## License
-
-This project is licensed under the MIT License.
+- [NeetCode solutions](https://github.com/anandtopu/neetcode-submissions): synced from NeetCode.io
+- [More DSA solutions](https://github.com/anandtopu/data_structures_and_algorithms): AlgoExpert, LeetCode, CodeChef and Scaler
+- [System design notes](https://github.com/anandtopu/system-design-basics): quorums, consensus and replication
